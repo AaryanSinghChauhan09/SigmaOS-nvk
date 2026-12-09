@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-nvk
 - **Description:** NVK
-- **Implementation:** Rust crate — 2 source file(s), ~87 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~388 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** Implement NVK Vulkan driver model (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
