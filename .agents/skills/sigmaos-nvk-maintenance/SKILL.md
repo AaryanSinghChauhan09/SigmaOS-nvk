@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nvk-maintenance
-description: Maintain SigmaOS-nvk (system): NVK
+description: "Maintain SigmaOS-nvk (system): NVK"
 ---
 
 # SigmaOS-nvk Maintenance & Parity Skill
