@@ -1,6 +1,6 @@
 # SigmaOS-nvk
 
-- **Description:** NVK
+- **Description:** NVK (NVIDIA Vulkan) driver model — GPU architecture device tables
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~388 non-empty LOC
 - **Tests:** `tests/` present
