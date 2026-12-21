@@ -3,7 +3,7 @@ name = "SigmaOS-nvk"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "NVK"
+description = "NVK (NVIDIA Vulkan) driver model — GPU architecture device tables"
 upstream = []
 
 [contract]
