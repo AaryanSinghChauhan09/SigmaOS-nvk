@@ -7,7 +7,7 @@ description = "NVK (NVIDIA Vulkan) driver model — GPU architecture device tabl
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-nvk"]
 depends_on = []
 
 [maturity]
