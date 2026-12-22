@@ -4,7 +4,7 @@ NVK
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-nvk`
 - **Maturity:** Implemented
 - **Language:** rust
 
