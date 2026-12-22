@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** NVK
+- **Description:** NVK (NVIDIA Vulkan) driver model — GPU architecture device tables
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-nvk` · Version `0.1.0` · Kind `graphics` · Category `Graphics`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
